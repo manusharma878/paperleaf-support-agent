@@ -6,3 +6,4 @@ __pycache__/
 .streamlit/secrets.toml
 tickets.csv
 test_output.txt
+STREAMLIT_SECRETS_PASTE_THIS.txt
