@@ -1,0 +1,8 @@
+.venv/
+.env
+paige/.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+tickets.csv
+test_output.txt
